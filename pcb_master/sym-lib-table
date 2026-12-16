@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "master")(type "KiCad")(uri "${KIPRJMOD}/lib/master.kicad_sym")(options "")(descr "DM box master symbols, from gen_sch.py"))
+)

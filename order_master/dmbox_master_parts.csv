@@ -1,0 +1,8 @@
+Refs,Part,Qty,Goes,Note
+U1,ESP32 DevKit V1 30-pin,1,into its socket,"antenna end to the board edge, USB toward the USB plug lane"
+U2,HW-617 PCA9548A I2C mux,1,into its socket,"labels upright, VIN bottom-left"
+U3,Serial Wombat 4B (DIP-8),1,into its socket,notch up; never solder the chip
+U4,Serial Wombat 4B (DIP-8),1,into its socket,notch up; never solder the chip
+"J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12,J13,J14,J15,J16,J17,J18,J19","JST-XH cables (switches, LEDs, OLEDs, encoders, 5 V in)",19,into the JST headers,see the board labels
+"TP1,TP2,TP3,TP4,TP5","test pads (bare, nothing to fit)",0,,TP1=GND TP2=3V3 TP3=5V TP4=SDA TP5=SCL
+"H1,H2,H3,H4",M3 mounting holes (unplated),0,,M3 screw + standoff each

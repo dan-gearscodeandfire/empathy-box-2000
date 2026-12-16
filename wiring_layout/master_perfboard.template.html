@@ -1,0 +1,164 @@
+<title>Empathy Box 2000 Main Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: the perfboard drawn hole-for-hole at the top, then the header table and the pin map. */
+:root {
+  --bg: #f2f4f0;
+  --surface: #ffffff;
+  --fg: #1c2420;
+  --muted: #5d6a62;
+  --line: #c9d2cb;
+  --accent: #b4561f;
+  --pcb: #d8bf8e; --hole: #9c8256; --ink: #2b2418; --ink-dim: #6e5f45;
+  --esp: #23272b; --esp-ink: #e9ece9; --esp-dim: #8d969c;
+  --mux: #4b2c8c; --dip: #191b1d; --jst: #f4f1e8; --jst-edge: #8f8a7c;
+  --pad: #c9cdd1; --pad-used: #e1b54a;
+  --w-gnd: #1d1f21; --w-3v3: #d23b2a; --w-5v: #f07c1a; --w-sig: #2e9a4a;
+  --w-sda: #2a6fd6; --w-scl: #d9a400; --w-enc: #8a4fc4; --halo: #d8bf8e;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131815; --surface: #1a211d; --fg: #e3e9e4; --muted: #9aa69e; --line: #2e3933; --accent: #e38b4f;
+    --pcb: #5b4b31; --hole: #2f2618; --ink: #f1e8d6; --ink-dim: #c4b597; --halo: #5b4b31;
+    --w-gnd: #e8e8e8; --jst: #e9e5da;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131815; --surface: #1a211d; --fg: #e3e9e4; --muted: #9aa69e; --line: #2e3933; --accent: #e38b4f;
+  --pcb: #5b4b31; --hole: #2f2618; --ink: #f1e8d6; --ink-dim: #c4b597; --halo: #5b4b31;
+  --w-gnd: #e8e8e8; --jst: #e9e5da;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--display); font-size: 15px; line-height: 1.55; }
+main { max-width: 1200px; margin: 0 auto; padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 32px; }
+header { display: grid; gap: 6px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-weight: 800; font-size: clamp(26px, 4vw, 38px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-weight: 600; font-size: 20px; margin: 0 0 12px; text-wrap: balance; }
+p { margin: 0; max-width: 70ch; }
+.lede { color: var(--muted); }
+code { font-family: var(--mono); font-size: .88em; }
+figure { margin: 0; display: grid; gap: 12px; }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.scroll svg { display: block; min-width: 1000px; width: 100%; height: auto; }
+figcaption { color: var(--muted); font-size: 14px; max-width: 90ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { display: inline-block; width: 26px; height: 4px; border-radius: 2px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+.cols > section { min-width: 0; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.chg { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); border: 1px solid var(--accent); border-radius: 3px; padding: 0 5px; }
+
+/* drawing */
+.pcb { fill: var(--pcb); stroke: var(--hole); stroke-width: 1; }
+.hole { fill: var(--hole); }
+.rail { stroke-width: 6; stroke-linecap: round; opacity: .85; }
+.rail.r3 { stroke: var(--w-3v3); }
+.rail.rg { stroke: var(--w-gnd); }
+.raill { fill: var(--ink); font: 600 10px var(--mono); letter-spacing: .08em; }
+.raill3 { fill: var(--w-3v3); font: 600 10px var(--mono); letter-spacing: .08em; }
+.esp { fill: var(--esp); }
+.ant { fill: #3a4046; stroke: var(--esp-dim); stroke-dasharray: 3 2; }
+.usb { fill: #b9bec2; stroke: #6b7175; }
+.mux { fill: var(--mux); opacity: .92; }
+.dip { fill: var(--dip); }
+.notch { fill: var(--pcb); }
+.p1dot { fill: #6c7277; }
+.pt { fill: var(--esp-ink); font: 600 12px var(--display); }
+.ps { fill: var(--esp-dim); font: 400 10px var(--display); }
+.pad { fill: var(--pad); stroke: #6b7175; stroke-width: .6; }
+.pad.used { fill: var(--pad-used); stroke: #7d5d12; }
+.pin { fill: var(--esp-ink); font: 600 8.5px var(--mono); }
+.pinx { fill: var(--esp-dim); font: 400 8.5px var(--mono); }
+.wt { fill: var(--ink); font: 800 10px var(--display); }
+.wp { fill: var(--esp-ink); font: 600 7px var(--mono); }
+.jst { fill: var(--jst); stroke: var(--jst-edge); stroke-width: 1; }
+.p1 { fill: var(--accent); }
+.hp { fill: var(--ink); font: 600 8.5px var(--mono); }
+.jn { fill: var(--ink); font: 800 11px var(--display); }
+.jt { fill: var(--ink-dim); font: 600 9.5px var(--display); }
+.lead { stroke: #8b8f93; stroke-width: 1.4; }
+.res { fill: #d9c79f; stroke: #8a7a55; stroke-width: .8; }
+.band { fill: #7a3b1e; }
+.rl { fill: var(--ink); font: 600 9px var(--mono); }
+.halo { fill: none; stroke: var(--halo); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.w { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.w.gnd { stroke: var(--w-gnd); } .w.v33 { stroke: var(--w-3v3); } .w.v5 { stroke: var(--w-5v); }
+.w.sig { stroke: var(--w-sig); } .w.sda { stroke: var(--w-sda); } .w.scl { stroke: var(--w-scl); }
+.w.enc { stroke: var(--w-enc); }
+.sj { fill: #b7b9bb; stroke: #5d6064; stroke-width: .8; }
+</style>
+
+<main>
+  <header>
+    <span class="eyebrow">Empathy Box 2000 · Secret Santa 2026 · DM box</span>
+    <h1>Main board, perfboard layout</h1>
+    <p class="lede">Hole-for-hole on a 0.1 in grid. The board holds only the ESP32, the HW-617 mux, the two Serial Wombats, the resistors and nineteen JST-XH headers. Every header brings its own GND wire, and its own 3V3 where the part needs one, straight back to a bus on this board. Nothing is daisy-chained between peripherals, so any one cable can be unplugged and checked alone.</p>
+  </header>
+
+  <figure>
+    <div class="scroll"><!--SVG--></div>
+    <div class="legend">
+      <span><i style="background:var(--w-gnd)"></i>GND</span>
+      <span><i style="background:var(--w-3v3)"></i>3V3</span>
+      <span><i style="background:var(--w-5v)"></i>5 V (USB to VIN only)</span>
+      <span><i style="background:var(--w-sda)"></i>SDA</span>
+      <span><i style="background:var(--w-scl)"></i>SCL</span>
+      <span><i style="background:var(--w-sig)"></i>GPIO signal</span>
+      <span><i style="background:var(--w-enc)"></i>Encoder signal</span>
+    </div>
+    <figcaption>Top and bottom buses are tied together down the right edge. Gold pads are used, grey pads are unused. The orange triangle on each header marks pin 1. Wires that cross are separate jumpers and do not connect; a connection is always a solder joint at a hole.</figcaption>
+  </figure>
+
+  <section>
+    <h2>Headers</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Header</th><th>Part</th><th>Pins, pin 1 first</th><th>Board side</th></tr></thead>
+        <tbody>
+          <tr><td>J1</td><td>USB jack</td><td>GND, 5V</td><td>5V to ESP32 VIN, GND to bus</td></tr>
+          <tr><td>J2-J5</td><td>Player switches 1-4</td><td>GND, SIG</td><td><code>D13</code> <code>D14</code> <code>D27</code> <code>D26</code></td></tr>
+          <tr><td>J6</td><td>ROLL button</td><td>GND, SIG</td><td><code>D25</code></td></tr>
+          <tr><td>J7-J10</td><td>Player LEDs 1-4</td><td>GND (cathode), SIG (anode)</td><td><code>RX2</code> <code>TX2</code> <code>D18</code> <code>D19</code>, each through 100 Ω</td></tr>
+          <tr><td>J11, J12</td><td>OLED X, Y</td><td>GND, VCC, SCL, SDA</td><td>mux channel 0, 1</td></tr>
+          <tr><td>J13, J14, J15</td><td>OLED Z, MAX, DAMAGE</td><td>GND, VCC, SCL, SDA</td><td>mux channel 2, 3, 4</td></tr>
+          <tr><td>J16, J17</td><td>Encoders X, Y</td><td>CLK, DT, 3V3, GND</td><td>SW4B #1 WP0/WP1, WP2/WP3</td></tr>
+          <tr><td>J18, J19</td><td>Encoders Z, MAX</td><td>CLK, DT, 3V3, GND</td><td>SW4B #2 WP0/WP1, WP2/WP3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="cols">
+    <section>
+      <h2>Pin map</h2>
+      <ul>
+        <li><span class="chg">changed</span> Switches move to <code>D13</code> <code>D14</code> <code>D27</code> <code>D26</code> and ROLL to <code>D25</code>, so every DM input leaves from the same header row as the USB power. <code>D4</code> and <code>D23</code> are now free.</li>
+        <li>LEDs <code>RX2</code>(16) <code>TX2</code>(17) <code>D18</code> <code>D19</code> and I2C <code>D21</code> SDA / <code>D22</code> SCL are unchanged, all on the other header row.</li>
+        <li>All five OLED headers use the same pin order, GND, VCC, SCL, SDA, matching the usual SSD1306 module. The X and Y lines cross once on the way to the bottom edge because the mux puts SDA before SCL on that row.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Check before soldering</h2>
+      <ul>
+        <li>HW-617 row spacing is drawn at 0.7 in. Measure your board against the perfboard first.</li>
+        <li>SW4B pins 2 and 3 are drawn as SDA and SCL. Confirm the order in figure 1 of the 4B user guide.</li>
+        <li>JST-XH is 2.5 mm pitch, slightly under 0.1 in. Two-pin and four-pin headers drop into perfboard fine; longer ones need a nudge.</li>
+        <li>Everything is 3V3. The only 5 V on the board is the USB wire into VIN.</li>
+      </ul>
+    </section>
+  </div>
+</main>

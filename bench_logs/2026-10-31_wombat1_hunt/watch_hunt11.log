@@ -1,0 +1,66 @@
+ets Jul 29 2019 12:21:46?
+?
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)?
+configsip: 0, SPIWP:0xee?
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00?
+mode:DIO, clock div:2?
+load:0x3fff0030,len:1184?
+load:0x40078000,len:13232?
+load:0x40080400,len:3028?
+entry 0x400805e4?
+?
+=== DIAG REPORT ===?
+bus lines: SDA pd=1 pu=1 | SCL pd=1 pu=1 | short: SCL stays 1 when SDA low, SDA stays 1 when SCL low
+  endTransmission(0x70) = 0 (0 ok, 2 NACK, 4/5 bus error/timeout)
+main bus: 0x6D 0x6E 0x70?
+mux: 0x70
+  ch0: -?
+  ch1: -?
+  ch2: -?
+  ch3: -?
+  ch4: -?
+  ch5: -?
+  ch6: -?
+  ch7: -?
+wombat 0x6D: version 'S04B203', supply 3350 mV
+wombat 0x6E: version 'S04B203', supply 3382 mV
+oled: NONE found behind the mux?
+inputs: SW1=1 SW2=1 SW3=1 SW4=0 ROLL=0   (SW1-3 idle 1, SW4/ROLL idle 0)?
+led1: blinking 1 Hz on D23 (active-low)?
+=== END REPORT ===?
+watch: LED1 shows 0x6D for 1200 s (solid = answers, off = absent, fast blink = bus stuck)
+[1206] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[5000] alive | watch: 0x6D answered 38/38 probes in the last 5 s | its frames 4360
+[10000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 9318
+[15000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 14278
+[20000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 19236
+[25000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 24194
+[30000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 29152
+[35000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 34111
+[40000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 39070
+[45000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 44028
+[50000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 48987
+[55000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 53945
+[60000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 58904
+[65000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 63862
+[70000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 68821
+[75000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 73779
+[80000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 78738
+[85000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 83696
+[90000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 88654
+[95000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 93613
+[100000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 98572
+[105000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 103531
+[110000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 108489
+[115000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 113448
+[120000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 118405
+[125000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 123363
+[130000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 128321
+[135000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 133277
+[140000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 138234
+[145000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 143191
+[150000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 148149
+[155000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 153107
+[160000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 158064
+
+[capture: port lost after 165 s: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))]

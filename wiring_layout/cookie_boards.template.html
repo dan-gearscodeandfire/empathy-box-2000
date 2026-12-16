@@ -1,0 +1,148 @@
+<title>Empathy Box 2000 Cookie Boards</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: four boards in a 2x2 grid, drawn hole for hole, then the wire list and the rules that made it. */
+:root {
+  --bg: #f2f4f0; --surface: #ffffff; --fg: #1c2420; --muted: #5d6a62; --line: #c9d2cb; --accent: #b4561f;
+  --pcb: #17191b; --cu: #c9a24a; --hole: #0d0e0f; --ink: #e9e6dc; --ink-dim: #9c9a92;
+  --esp: #2f3438; --mux: #4b2c8c; --dip: #2a2c2e; --jst: #f4f1e8; --jst-edge: #8f8a7c;
+  --w-3v3: #e0442f; --w-gnd: #8fa0ab; --sig: #3fb35c; --back: #3aa0e8; --port: #ffcc33;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #131815; --surface: #1a211d; --fg: #e3e9e4; --muted: #9aa69e; --line: #2e3933; --accent: #e38b4f; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #131815; --surface: #1a211d; --fg: #e3e9e4; --muted: #9aa69e; --line: #2e3933; --accent: #e38b4f; color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font-family: var(--display); font-size: 15px; line-height: 1.55; }
+main { max-width: 1160px; margin: 0 auto; padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 32px; }
+header { display: grid; gap: 6px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-weight: 800; font-size: clamp(26px, 4vw, 38px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-weight: 600; font-size: 20px; margin: 0 0 12px; }
+p { margin: 0; max-width: 72ch; }
+.lede { color: var(--muted); }
+.ok { font-family: var(--mono); font-size: 13px; color: var(--fg); border-left: 3px solid #3fb35c; padding: 4px 10px; background: var(--surface); }
+code { font-family: var(--mono); font-size: .88em; }
+figure { margin: 0; display: grid; gap: 12px; }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.scroll svg { display: block; min-width: 980px; width: 100%; height: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { display: inline-block; width: 24px; height: 4px; border-radius: 2px; }
+figcaption { color: var(--muted); font-size: 14px; max-width: 90ch; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+.cols > section { min-width: 0; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.tablewrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 12px; border-bottom: 1px solid var(--line); }
+th { position: sticky; top: 0; background: var(--surface); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+
+.pcb { fill: var(--pcb); }
+.bt { fill: var(--fg); font: 800 15px var(--display); }
+.br { fill: var(--muted); font: 600 12px var(--display); }
+.cu { stroke: var(--cu); stroke-width: 9; stroke-linecap: round; opacity: .55; }
+.cu3 { stroke: var(--w-3v3); opacity: .8; }
+.cug { stroke: var(--w-gnd); opacity: .8; }
+.hole { fill: var(--hole); stroke: var(--cu); stroke-width: 1.4; }
+.mhole { fill: none; stroke: var(--cu); stroke-width: 2; }
+.rail3 { fill: var(--w-3v3); font: 700 10px var(--mono); }
+.railg { fill: var(--w-gnd); font: 700 10px var(--mono); }
+.bridge { stroke: #f2f2f2; stroke-width: 5; stroke-linecap: round; }
+.body { opacity: .9; }
+.body.esp { fill: var(--esp); } .body.mux { fill: var(--mux); } .body.dip { fill: var(--dip); stroke: #555; }
+.bl { fill: #eef0ee; font: 700 12px var(--display); }
+.pad { fill: #e1b54a; stroke: #7d5d12; stroke-width: .7; }
+.pl { fill: #f4f1e8; font: 600 8px var(--mono); }
+.dipl { font-size: 7.5px; }
+.notch { fill: var(--pcb); stroke: #555; stroke-width: 1.2; }
+.pin1 { fill: var(--accent); }
+.lead { stroke: #b9bcbf; stroke-width: 1.6; }
+.res { fill: #d9c79f; stroke: #8a7a55; }
+.rv { fill: #3b2a12; font: 700 8px var(--mono); }
+.jh { fill: none; stroke: var(--pcb); stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+.jf { fill: none; stroke: var(--sig); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+.jb { fill: none; stroke: var(--back); stroke-width: 2.4; stroke-dasharray: 6 4; stroke-linejoin: round; stroke-linecap: round; }
+.jfe { fill: var(--sig); stroke: var(--pcb); stroke-width: 1.5; }
+.jbe { fill: var(--pcb); stroke: var(--back); stroke-width: 2.4; }
+.jfl, .jbl { font: 700 8.5px var(--mono); paint-order: stroke; stroke: var(--pcb); stroke-width: 3px; }
+.jfl { fill: #8fe0a2; } .jbl { fill: #9fd2f7; }
+.jst { fill: var(--jst); stroke: var(--jst-edge); opacity: .92; }
+.hpad { fill: #e1b54a; stroke: #7d5d12; stroke-width: .7; }
+.hpad.p1 { fill: var(--accent); }
+.hl { fill: #2b2418; font: 700 8px var(--mono); }
+.hn { fill: var(--ink); font: 700 10px var(--display); }
+.port { fill: var(--port); stroke: #6b5300; stroke-width: 1.2; }
+.port.pback { fill: var(--back); stroke: #0b3d63; }
+.pt { fill: var(--port); font: 700 8.5px var(--mono); paint-order: stroke; stroke: var(--pcb); stroke-width: 3px; }
+</style>
+
+<main>
+  <header>
+    <span class="eyebrow">Empathy Box 2000 · Secret Santa 2026 · DM box</span>
+    <h1>Four ElectroCookie boards</h1>
+    <p class="lede">The main electronics split across four snappable ElectroCookie boards. On every board the top rail is 3V3 and the bottom rail is GND. Power reaches parts through the rails, solder bridges and column buses instead of wires, and every board gets its own power pair straight from Board A.</p>
+    <p class="ok"><!--STATS--></p>
+  </header>
+
+  <figure>
+    <div class="scroll"><!--SVG--></div>
+    <div class="legend">
+      <span><i style="background:var(--w-3v3)"></i>3V3 rail</span>
+      <span><i style="background:var(--w-gnd)"></i>GND rail</span>
+      <span><i style="background:#f2f2f2"></i>solder bridge (copper side)</span>
+      <span><i style="background:var(--sig)"></i>jumper wire, component side</span>
+      <span><i style="background:var(--port)"></i>board-to-board wire end</span>
+    </div>
+    <figcaption>Drawn from the component side. Gold bars are the board's own copper strips and rails; a white bar is a solder bridge between neighbouring holes. A yellow dot is where a board-to-board wire lands, tagged with the other board and the signal. A blue dot means solder that wire on the copper side because a JST housing covers the hole. The orange pad on each header is pin 1. Every jumper is one insulated wire soldered at its two dotted ends and nowhere else; where a jumper crosses a hole, a strip or another wire, it just lies over it. Bends sit between holes on purpose.</figcaption>
+  </figure>
+
+  <div class="cols">
+    <section>
+      <h2>How the rails do the work</h2>
+      <ul>
+        <li><strong>The ESP32 lines up with the rails.</strong> Its 15-pin rows match the 15-hole rails, so on rows 3 and 13 every ESP32 pin's strip reaches the hole beside a rail. Each switch and ROLL header stands straight under or over its own pin with one pin in the rail. No wires.</li>
+        <li><strong>Switches use whichever rail they reach.</strong> Switches 1-3 close to GND (internal pull-up). Switch 4 and ROLL sit on the top edge and close to 3V3 (internal pull-down). The firmware reads each one the right way round.</li>
+        <li><strong>Column buses.</strong> Bridging one column across all four band gaps turns it into a top-to-bottom power bus. Boards C and D give every 4-pin header a GND column and a 3V3 column, so no header needs a power wire.</li>
+        <li><strong>Wombats go in notch RIGHT.</strong> Pin 1 (Vdd, the orange dot) is then top right, and Vdd sits straight above GND in the same column, so one column feeds the chip from both rails. Check the notch before you solder the socket.</li>
+        <li><strong>Each Wombat feeds the header right above it and the one right below it.</strong> WP2 and WP3 run straight down to the bottom header (X on #1, Y on #2). WP0 runs straight up to the top header's DT. WP1 steps one column left with a bridge under the socket, then up to the top header's CLK (Z on #1, MAX on #2). The only jumpers are SDA, SCL and one short 3V3 hop per bottom header.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Changes from the single-board layout</h2>
+      <ul>
+        <li>Switches move to <code>D12</code> <code>D26</code> <code>D32</code> <code>D18</code>, ROLL to <code>RX2</code> (GPIO16). LEDs drive from <code>D23</code> <code>D19</code> <code>TX2</code> <code>D4</code>.</li>
+        <li><strong>LEDs are active-low</strong>: anode on the 3V3 rail, cathode to the GPIO through its cable. Put each 100 Ω resistor at the LED end of the cable.</li>
+        <li>All 4-pin headers share one pin order: GND, 3V3, then the two signals (SCL, SDA for OLEDs; CLK, DT for encoders).</li>
+        <li>The 2.2 kΩ pull-ups move to Board B, next to the mux.</li>
+        <li>JST housings standing on end are kept three columns apart, so every housing fits.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section>
+    <h2>On-board jumpers</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Board</th><th>Solder end 1 (col, row)</th><th>Solder end 2 (col, row)</th><th>Side</th><th>Signal</th></tr></thead>
+        <tbody><!--JUMPERS--></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Board-to-board wires</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>From</th><th>Hole (col, row)</th><th>To</th><th>Hole (col, row)</th><th>Signal</th></tr></thead>
+        <tbody><!--LINKS--></tbody>
+      </table>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,20 @@
+# downloaded tools and third-party datasheets (re-downloadable)
+/pcb/tools/
+# scratch and per-user KiCad state
+/pcb/logs/
+/pcb/place_top.*
+/pcb/sch_preview.png
+/pcb/pos_raw.csv
+/pcb/erc.rpt
+/pcb/dmbox_player_schematic.pdf
+*.kicad_prl
+# PlatformIO build output
+.pio/
+# master board: same split as /pcb/
+/pcb_master/tools/
+/pcb_master/logs/
+/pcb_master/place_top.*
+/pcb_master/pos_raw.csv
+/pcb_master/erc.rpt
+__pycache__/
+

@@ -1,0 +1,227 @@
+[
+ {
+  "designator": "U1A",
+  "lcsc": "C25503121",
+  "footprint": "HDR-TH_2541FV-15P-B",
+  "comment": "1x15 female header 2.54 mm, 8.5 mm",
+  "x": 26.78,
+  "y": -35.2,
+  "rot": 0
+ },
+ {
+  "designator": "U1B",
+  "lcsc": "C25503121",
+  "footprint": "HDR-TH_2541FV-15P-B",
+  "comment": "1x15 female header 2.54 mm, 8.5 mm",
+  "x": 26.78,
+  "y": -9.8,
+  "rot": 0
+ },
+ {
+  "designator": "U2A",
+  "lcsc": "C2905419",
+  "footprint": "HDR-TH_12P-P2.54-V-F",
+  "comment": "1x12 female header 2.54 mm, 8.5 mm",
+  "x": 36.0,
+  "y": -74.89,
+  "rot": 0
+ },
+ {
+  "designator": "U2B",
+  "lcsc": "C2905419",
+  "footprint": "HDR-TH_12P-P2.54-V-F",
+  "comment": "1x12 female header 2.54 mm, 8.5 mm",
+  "x": 36.0,
+  "y": -57.11,
+  "rot": 0
+ },
+ {
+  "designator": "U3",
+  "lcsc": "C72124",
+  "footprint": "DIP-8_L10.2-W10.2-P2.54-LS7.6-BL",
+  "comment": "DIP-8 IC socket 7.62 mm",
+  "x": 67.81,
+  "y": -43.81,
+  "rot": 270
+ },
+ {
+  "designator": "U4",
+  "lcsc": "C72124",
+  "footprint": "DIP-8_L10.2-W10.2-P2.54-LS7.6-BL",
+  "comment": "DIP-8 IC socket 7.62 mm",
+  "x": 67.81,
+  "y": -65.81,
+  "rot": 270
+ },
+ {
+  "designator": "J1",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -44.75,
+  "rot": 270
+ },
+ {
+  "designator": "J2",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -53.25,
+  "rot": 90
+ },
+ {
+  "designator": "J3",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -61.75,
+  "rot": 90
+ },
+ {
+  "designator": "J4",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -70.25,
+  "rot": 90
+ },
+ {
+  "designator": "J5",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -78.75,
+  "rot": 90
+ },
+ {
+  "designator": "J6",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 5.0,
+  "y": -87.25,
+  "rot": 90
+ },
+ {
+  "designator": "J7",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 58.25,
+  "y": -4.0,
+  "rot": 180
+ },
+ {
+  "designator": "J8",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 67.25,
+  "y": -4.0,
+  "rot": 180
+ },
+ {
+  "designator": "J9",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 76.25,
+  "y": -4.0,
+  "rot": 180
+ },
+ {
+  "designator": "J10",
+  "lcsc": "C158012",
+  "footprint": "CONN-TH_B2B-XH-A-LF-SN",
+  "comment": "JST XH 2-pin vertical B2B-XH-A(LF)(SN)",
+  "x": 85.25,
+  "y": -4.0,
+  "rot": 180
+ },
+ {
+  "designator": "J11",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 17.75,
+  "y": -94.0,
+  "rot": 180
+ },
+ {
+  "designator": "J12",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 33.75,
+  "y": -94.0,
+  "rot": 180
+ },
+ {
+  "designator": "J13",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 49.75,
+  "y": -94.0,
+  "rot": 180
+ },
+ {
+  "designator": "J14",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 65.75,
+  "y": -94.0,
+  "rot": 180
+ },
+ {
+  "designator": "J15",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 81.75,
+  "y": -94.0,
+  "rot": 180
+ },
+ {
+  "designator": "J16",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 95.5,
+  "y": -27.75,
+  "rot": 90
+ },
+ {
+  "designator": "J17",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 95.5,
+  "y": -42.75,
+  "rot": 90
+ },
+ {
+  "designator": "J18",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 95.5,
+  "y": -57.75,
+  "rot": 90
+ },
+ {
+  "designator": "J19",
+  "lcsc": "C144395",
+  "footprint": "CONN-TH_B4B-XH-A-LF-SN",
+  "comment": "JST XH 4-pin vertical B4B-XH-A(LF)(SN)",
+  "x": 95.5,
+  "y": -72.75,
+  "rot": 90
+ }
+]

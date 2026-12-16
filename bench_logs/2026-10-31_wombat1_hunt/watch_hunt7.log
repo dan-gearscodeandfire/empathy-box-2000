@@ -1,0 +1,73 @@
+watch: LED1 shows 0x6D for 1200 s (solid = answers, off = absent, fast blink = bus stuck)
+[5284] watch: 0x6D absent (code 2) | 0x6E answers
+[10000] alive | watch: 0x6D answered 0/48 probes in the last 5 s | its frames 0
+[15000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[20000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[25000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[30000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[35000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[40000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[45000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[50000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[55000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[60000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[65000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[70000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[75000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[80000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[85000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[90000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[95000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[100000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 0
+[101884] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[105000] alive | watch: 0x6D answered 32/50 probes in the last 5 s | its frames 224052
+[110000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 229006
+[115000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 233961
+[120000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 238915
+[125000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 243869
+[130000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 248823
+[135000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 253777
+[140000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 258731
+[145000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 263686
+[150000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 268641
+[155000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 273595
+[160000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 278550
+[165000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 283505
+[170000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 288460
+[175000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 293415
+[180000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 298371
+[185000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 303326
+[190000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 308281
+[195000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 313236
+[200000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 318190
+[205000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 323145
+[210000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 328100
+[215000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 333054
+[220000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 338009
+[225000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 342964
+[230000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 347920
+[235000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 352875
+[240000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 357829
+[245000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 362785
+[250000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 367740
+[255000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 372695
+[260000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 377650
+[265000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 382605
+[270000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 387560
+[275000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 392514
+[280000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 397469
+[285000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 402424
+[290000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 407379
+[295000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 412335
+[300000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 417290
+[305000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 422245
+[310000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 427201
+[315000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 432157
+[320000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 437113
+[325000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 442069
+[330000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 447024
+[331484] watch: 0x6D absent (code 2) | 0x6E answers
+[331584] verdict: back after 100 ms, frames 448411 -> 448610: KEPT RUNNING, so power held and a DATA line broke (SDA or SCL)
+[331584] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+
+[capture: port lost after 327 s: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))]

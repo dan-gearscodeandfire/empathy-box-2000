@@ -1,0 +1,64 @@
+[117794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[122794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[127794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[132794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[137794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[142794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[147794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[152794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[157794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[162794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[167794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[172794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[177794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[182794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[187794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[192794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[197794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[202794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[207794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[212794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[217794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[222794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[227794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[232794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[237794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[242794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[247794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[252794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[257794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[262794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[267794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[272794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[277794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[282794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[287794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[292794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[297794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[298994] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[302794] alive | watch: 0x6D answered 39/50 probes in the last 5 s
+[307794] alive | watch: 0x6D answered 50/50 probes in the last 5 s
+[312794] alive | watch: 0x6D answered 50/50 probes in the last 5 s
+[312894] watch: 0x6D absent (code 2) | 0x6E answers
+[317794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[322794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[327794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[332794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[337794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[342794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[347794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[352794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[357794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[362794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[367794] alive | watch: 0x6D answered 0/50 probes in the last 5 s
+[371694] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[371794] watch: 0x6D absent (code 2) | 0x6E answers
+[371894] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[372794] alive | watch: 0x6D answered 11/50 probes in the last 5 s
+[377794] alive | watch: 0x6D answered 50/50 probes in the last 5 s
+[382794] alive | watch: 0x6D answered 50/50 probes in the last 5 s
+[387794] watch: done
+[387794] wombat 0x6D WP2/WP3 count 1 (-16378)
+[387794] wombat 0x6D WP1/WP0 count 1 (-16378)
+[387794] alive | wombat 0x6D WP2/WP3=1 WP1/WP0=1 | wombat 0x6E WP2/WP3=1 WP1/WP0=1?
+[392794] alive | wombat 0x6D WP2/WP3=1 WP1/WP0=1 | wombat 0x6E WP2/WP3=1 WP1/WP0=1?

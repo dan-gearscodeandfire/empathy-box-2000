@@ -1,0 +1,96 @@
+<title>DM Damage Box Continuity Checks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Marcellus+SC&display=swap">
+<style>
+/* Layout: one reading column of bench steps, each step a full-width board picture with its key underneath. */
+:root {
+  --bg: #f3f6f4;
+  --panel: #ffffff;
+  --fg: #16211c;
+  --muted: #56645d;
+  --rule: #cdd8d2;
+  --mask: #1f6b4a;      /* solder-mask green, the accent */
+  --no: #c20000;        /* must not beep */
+  --yes: #00822a;       /* must beep */
+  --ohm: #0046c8;       /* read ohms */
+  --diode: #8200aa;     /* diode mode */
+  --display: "Marcellus SC", "Palatino Linotype", Georgia, serif;
+  --body: "Literata", Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101713; --panel: #18211c; --fg: #e6eee9; --muted: #9fb0a7; --rule: #2c3a33;
+    --mask: #5fc394; --no: #ff7a70; --yes: #5fd884; --ohm: #7fa8ff; --diode: #d48cf0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101713; --panel: #18211c; --fg: #e6eee9; --muted: #9fb0a7; --rule: #2c3a33;
+  --mask: #5fc394; --no: #ff7a70; --yes: #5fd884; --ohm: #7fa8ff; --diode: #d48cf0;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.55; }
+.wrap { max-width: 980px; margin: 0 auto; padding-inline: 16px; padding-block: 40px 64px; display: flex; flex-direction: column; gap: 40px; }
+h1, h2 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.1; color: var(--mask); }
+h2 { font-size: 1.45rem; }
+p { margin: 0; max-width: 65ch; }
+header { display: flex; flex-direction: column; gap: 12px; border-bottom: 2px solid var(--mask); padding-bottom: 24px; }
+.rules { font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 14px; }
+figure { margin: 0; background: var(--panel); border: 1px solid var(--rule); }
+figure img { display: block; width: 100%; height: auto; }
+ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; max-width: 65ch; }
+li { display: flex; gap: 10px; align-items: baseline; }
+.k { font-family: var(--mono); font-size: 0.8rem; font-weight: 700; white-space: nowrap; }
+.no { color: var(--no); } .yes { color: var(--yes); } .ohm { color: var(--ohm); } .diode { color: var(--diode); }
+footer { color: var(--muted); font-size: 0.92rem; border-top: 1px solid var(--rule); padding-top: 20px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>DM Damage Box Continuity Checks</h1>
+    <p>Player unit carrier board v0.2. Each arrow joins the two points to probe and carries the reading to expect.</p>
+    <p class="rules">No cells in &middot; no ESP32 plugged in &middot; no USB</p>
+  </header>
+
+  <section>
+    <h2>Step 1. Must not beep</h2>
+    <figure><img src="pairs_1_must_not_beep.png" alt="Top of the board with red arrows joining six pairs of points that must not be shorted"></figure>
+    <ul>
+      <li><span class="k no">RED</span><span>These pairs must read open or high. COLL to PADA is the output pair; if it beeps, stop.</span></li>
+      <li><span class="k no">CLIMBS</span><span>HV to PADA starts low and rises for a second while the series capacitors charge.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Step 2. Must beep, and resistance</h2>
+    <figure><img src="pairs_2_beep_and_ohms.png" alt="Top of the board with green arrows for pairs that must beep and blue arrows labelled with expected resistance"></figure>
+    <ul>
+      <li><span class="k yes">GREEN</span><span>Must beep. GND to SENSE beeps and should read 10 ohms; that resistor sets the 82 mA ceiling.</span></li>
+      <li><span class="k ohm">BLUE</span><span>Switch to ohms and compare with the value on the arrow.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Step 3. Diode mode and the switch</h2>
+    <figure><img src="pairs_3_diode_and_switch.png" alt="Top of the board with purple arrows for two diode-mode checks and a green arrow for the power switch check"></figure>
+    <ul>
+      <li><span class="k diode">PURPLE</span><span>Diode mode. The arrow runs from the red probe to the black probe. Swapped, both read open.</span></li>
+      <li><span class="k yes">GREEN</span><span>Try both pads of R23. One beeps to GND in one switch position only, and that position is ON.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Step 4. Bottom, after soldering the holders</h2>
+    <figure><img src="pairs_bottom_after_holders.png" alt="Bottom of the board with arrows between the four battery holder pins"></figure>
+    <ul>
+      <li><span class="k yes">GREEN</span><span>Cell 1 minus to cell 2 plus must beep. It is the link between the two cells.</span></li>
+      <li><span class="k no">RED</span><span>Everything else stays open with the holders empty. The board is flipped here, so the antenna end is on the right.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Drawn on the design renders, not a photo of a delivered board. Expected readings come from the design file and have not been measured.</p>
+  </footer>
+</div>

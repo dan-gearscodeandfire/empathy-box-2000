@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DM Damage Box</title>
+<style>
+/* Tokens and type rules mirror gearscodeandfire.com (website/site/src/styles/global.css).
+   Marcellus SC ships a SINGLE weight (400). Never set 600/700 on it. */
+@font-face {
+  font-family: "MarcellusSC";
+  src: url("/fonts/marcellus-sc-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Literata";
+  src: url("/fonts/literata-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --void: #0B0B0C;
+  --plate: #141416;
+  --plate2: #1A1A1D;
+  --rule: #2A2A2E;
+  --rule-hi: #3A3A40;
+  --white: #F5F3F0;
+  --muted: #ECE9E4;
+  --dim: #D2CDC6;
+  --fire: #D7261E;
+  --fire-hi: #F04034;
+  --display: "MarcellusSC", "Copperplate", "Copperplate Gothic Light", serif;
+  --body: "Literata", Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --pad: clamp(1rem, 4vw, 2.5rem);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--void);
+  color: var(--white);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(120% 80% at 50% -10%, #171618 0%, var(--void) 60%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.wrap { max-width: 72rem; margin: 0 auto; padding: 0 var(--pad) 4rem; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--fire-hi); outline-offset: 3px; }
+
+/* ---------- nameplate ---------- */
+.plate-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1.75rem, 5vw, 3rem) 0 0;
+}
+.eyebrow {
+  font-family: var(--display);
+  font-size: 0.6875rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin: 0 0 0.75rem;
+}
+.wordmark {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-size: clamp(1.5rem, 4.5vw, 2.5rem);
+  line-height: 1.12;
+  margin: 0;
+}
+.link-line {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 0.75rem 0 0;
+}
+.link-line .bad { color: var(--fire-hi); }
+.ignite {
+  height: 2px;
+  margin: 1.5rem 0 0;
+  background: linear-gradient(90deg, var(--fire) 0%, var(--fire-hi) 30%, transparent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  animation: ignite 1100ms cubic-bezier(0.16, 0.84, 0.3, 1) 180ms forwards;
+}
+@keyframes ignite { to { transform: scaleX(1); } }
+
+/* ---------- buttons ---------- */
+button {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: transparent;
+  border: 1px solid var(--rule-hi);
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+button:hover { border-color: var(--white); }
+button:disabled { color: var(--dim); border-color: var(--rule); cursor: not-allowed; }
+button.is-on { border-color: var(--fire); color: var(--fire-hi); }
+button.fire { border-color: color-mix(in srgb, var(--fire) 60%, transparent); color: var(--fire-hi); }
+button.fire:hover:not(:disabled) { background: var(--fire); border-color: var(--fire); color: var(--white); }
+.stop-all {
+  font-size: 0.9375rem;
+  letter-spacing: 0.3em;
+  padding: 1rem 1.75rem;
+  background: var(--fire);
+  border-color: var(--fire);
+  color: var(--white);
+}
+.stop-all:hover { background: var(--fire-hi); border-color: var(--fire-hi); }
+
+/* ---------- sections ---------- */
+.section-rule {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: clamp(2rem, 5vw, 3rem) 0 1.25rem;
+}
+.section-rule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--rule-hi), transparent);
+}
+.section-rule h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 0.8125rem;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  margin: 0;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.note {
+  border-left: 2px solid var(--fire);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  max-width: 66ch;
+}
+.note strong { color: var(--white); font-weight: 600; }
+.empty { color: var(--muted); margin: 0; }
+
+/* ---------- helper placards ---------- */
+.rack { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 1.25rem; }
+.unit {
+  position: relative;
+  background: linear-gradient(180deg, var(--plate2), var(--plate));
+  border: 1px solid var(--rule);
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.1rem;
+  min-width: 0;
+}
+.unit::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rule-hi) 20%, var(--rule-hi) 80%, transparent);
+}
+.unit.is-armed { border-color: color-mix(in srgb, var(--fire) 55%, var(--rule)); }
+.unit.is-lost { border-style: dashed; }
+.unit-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1.25rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin: 0;
+}
+.unit-mac { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; color: var(--dim); }
+.spec {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0.875rem 0 0;
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+}
+.spec div { display: flex; justify-content: space-between; gap: 0.75rem; }
+.spec dt { color: var(--dim); }
+.spec dd { margin: 0; color: var(--white); font-variant-numeric: tabular-nums; }
+.spec dd.hot { color: var(--fire-hi); }
+.spec dd.off { color: var(--muted); }
+.lasthit { font-family: var(--mono); font-size: 0.8125rem; color: var(--dim); margin: 0 0 0.9rem; overflow-wrap: anywhere; }
+.lasthit span { color: var(--white); }
+.lasthit span.off { color: var(--muted); }
+.row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.row > button { flex: 1 1 auto; }
+.fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-family: var(--display);
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+input[type="number"] {
+  width: 100%;
+  font-family: var(--mono);
+  font-size: 0.9375rem;
+  color: var(--white);
+  background: var(--void);
+  border: 1px solid var(--rule-hi);
+  padding: 0.45rem 0.55rem;
+  font-variant-numeric: tabular-nums;
+}
+.current { display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem; gap: 0.75rem; align-items: end; }
+input[type="range"] { width: 100%; accent-color: var(--fire); margin: 0 0 0.6rem; }
+.result { font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); min-height: 1.3em; margin: 0; overflow-wrap: anywhere; }
+.result.bad { color: var(--fire-hi); }
+
+/* ---------- log ---------- */
+.log {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  background: var(--plate);
+  border: 1px solid var(--rule);
+  padding: 1rem 1.25rem;
+  height: 16rem;
+  overflow: auto;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.log .t { color: var(--dim); }
+.log .sent { color: var(--white); }
+.log .reply { color: var(--muted); }
+.log .event { color: var(--fire-hi); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ignite { animation: none; transform: scaleX(1); }
+  * { transition-duration: 1ms !important; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="plate-head">
+      <div>
+        <p class="eyebrow">Gears, Code, and Fire</p>
+        <h1 class="wordmark">DM Damage Box</h1>
+        <p class="link-line" id="link">Looking for the master</p>
+      </div>
+      <button class="stop-all" id="stop-all" type="button">Stop all</button>
+    </div>
+    <div class="ignite"></div>
+  </header>
+
+  <p class="note"><strong>Pads go on a person only when that helper is on battery with no cable attached.</strong>
+  A helper that is plugged into anything gets a resistor on the jack.</p>
+
+  <div class="section-rule"><h2>Voluntary helpers</h2></div>
+  <p class="empty" id="empty">No helpers heard yet. Switch one on within range of the master.</p>
+  <div class="rack" id="rack"></div>
+
+  <div class="section-rule"><h2>Log</h2></div>
+  <pre class="log" id="log" aria-live="off"></pre>
+</div>
+
+<template id="unit-template">
+  <section class="unit">
+    <div>
+      <h3 class="unit-title"></h3>
+      <span class="unit-mac"></span>
+    </div>
+    <dl class="spec">
+      <div><dt>Link</dt><dd data-f="link"></dd></div>
+      <div><dt>Battery</dt><dd data-f="vbat"></dd></div>
+      <div><dt>Armed</dt><dd data-f="armed"></dd></div>
+      <div><dt>50 V rail</dt><dd data-f="hv"></dd></div>
+    </dl>
+    <p class="lasthit">Last hit: <span data-f="lasthit"></span></p>
+    <div class="row">
+      <button type="button" data-a="arm">Arm</button>
+      <button type="button" data-a="hv">Rail on</button>
+      <button type="button" data-a="stop">Stop</button>
+    </div>
+    <div class="current">
+      <label>Current (mA)<input type="range" data-i="ma-range" min="0" max="82" step="1" value="5"></label>
+      <input type="number" data-i="ma" min="0" max="82" step="0.5" value="5" aria-label="Current in milliamps">
+    </div>
+    <div class="fields">
+      <label>Width (us)<input type="number" data-i="width" min="20" max="1000" step="10" value="100"></label>
+      <label>Rate (Hz)<input type="number" data-i="hz" min="1" max="1000" step="1" value="20"></label>
+      <label>Count<input type="number" data-i="count" min="1" max="2000" step="1" value="20"></label>
+      <label>Sets<input type="number" data-i="sets" min="1" max="40" step="1" value="1"></label>
+      <label>Gap (ms)<input type="number" data-i="gap" min="10" max="1000" step="5" value="50"></label>
+    </div>
+    <p class="result" data-f="plan"></p>
+    <div class="row">
+      <button type="button" class="fire" data-a="pulse">One pulse</button>
+      <button type="button" class="fire" data-a="burst">Burst</button>
+      <button type="button" class="fire" data-a="sets">Sets</button>
+      <button type="button" class="fire" data-a="sense">Measure</button>
+    </div>
+    <p class="result" data-f="result"></p>
+  </section>
+</template>
+
+<script>
+const rack = document.getElementById("rack");
+const units = new Map();
+
+async function post(path, body) {
+  const res = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body || {}) });
+  return res.json();
+}
+
+// the JSON part of a reply line such as "24:6F:28:AA:BB:01 {...}"
+function parseReply(line) {
+  try { return JSON.parse(line.slice(line.indexOf("{"))); } catch (e) { return { ok: false, err: line }; }
+}
+
+async function send(mac, cmd) {
+  const out = await post("/api/send", { target: mac, cmd });
+  if (out.err) return { ok: false, err: out.err };
+  if (!out.replies || !out.replies.length) return { ok: false, err: "no reply" };
+  return parseReply(out.replies[out.replies.length - 1]);
+}
+
+function num(el, name) {
+  const input = el.querySelector(`[data-i="${name}"]`);
+  const v = Math.min(Number(input.max), Math.max(Number(input.min), Number(input.value) || 0));
+  input.value = v;
+  return v;
+}
+
+// every reply line of one command, parsed
+async function sendAll(mac, cmd) {
+  const out = await post("/api/send", { target: mac, cmd });
+  if (out.err) return [{ ok: false, err: out.err }];
+  return (out.replies || []).map(parseReply);
+}
+
+// what Burst and Sets would do with the fields as they stand (the master caps a set hit at 2000 ms)
+function paintPlan(el) {
+  const v = name => Number(el.querySelector(`[data-i="${name}"]`).value) || 0;
+  const count = v("count"), hz = v("hz"), sets = Math.max(1, v("sets")), gap = v("gap");
+  if (!hz) return;
+  const burstMs = Math.ceil(count * 1000 / hz);
+  const totalMs = sets * burstMs + (sets - 1) * gap;
+  const p = el.querySelector('[data-f="plan"]');
+  p.textContent = `Burst: ${count} pulses, ${burstMs} ms.  Sets: ${sets} x ${count} = ${sets * count} pulses, ` +
+    `${totalMs} ms` + (sets > 1 && totalMs > 2000 ? " (over the 2000 ms cap)" : "");
+  p.classList.toggle("bad", sets > 1 && totalMs > 2000);
+  const width = v("width");
+  if (width * hz > 200000) { p.textContent += "  Width x rate is over 20% on time: the helper will refuse."; p.classList.add("bad"); }
+}
+
+function show(el, text, bad) {
+  const p = el.querySelector('[data-f="result"]');
+  p.textContent = text;
+  p.classList.toggle("bad", !!bad);
+}
+
+async function act(mac, el, action) {
+  const state = units.get(mac).state || {};
+  let r;
+  if (action === "arm") r = await send(mac, "arm");
+  else if (action === "stop") r = await send(mac, "stop");
+  else if (action === "hv") r = await send(mac, state.hv ? "hv 0" : "hv 1");
+  else {
+    r = await send(mac, `ma ${num(el, "ma")}`);
+    if (r.ok) {
+      const width = num(el, "width");
+      if (action === "pulse") r = await send(mac, `pulse ${width}`);
+      else if (action === "burst") r = await send(mac, `burst ${num(el, "count")} ${num(el, "hz")} ${width}`);
+      else if (action === "sets") {
+        // the master answers first with the plan (or why not), then the helper answers the first burst
+        const cmd = `sets ${num(el, "sets")} ${num(el, "count")} ${num(el, "hz")} ${width} ${num(el, "gap")}`;
+        const lines = await sendAll(mac, cmd);
+        r = lines.find(x => "sets" in x || !x.ok) || { ok: false, err: "no reply" };
+      }
+      else r = await send(mac, `sense ${Math.max(300, width)}`);
+    }
+  }
+  if (!r.ok) show(el, r.err || "failed", true);
+  else if (action === "sense") show(el, `measured ${r.sense_ma} mA, set ${r.set_ma} mA, ${r.width_us} us pulse`);
+  else if (action === "pulse") show(el, `pulse sent, ${r.width_us} us`);
+  else if (action === "burst") show(el, `burst running: ${r.count} pulses at ${r.hz} Hz, ${r.width_us} us`);
+  else if (action === "sets") show(el, `sets running: ${r.sets} x ${r.count} pulses (${r.pulses}), ${r.gap_ms} ms gaps, ${r.total_ms} ms`);
+  else show(el, "");
+  refresh();
+}
+
+function addUnit(mac, index) {
+  const el = document.getElementById("unit-template").content.firstElementChild.cloneNode(true);
+  el.querySelector(".unit-title").textContent = `Helper ${index}`;
+  el.querySelector(".unit-mac").textContent = mac;
+  const range = el.querySelector('[data-i="ma-range"]');
+  const ma = el.querySelector('[data-i="ma"]');
+  range.addEventListener("input", () => { ma.value = range.value; });
+  ma.addEventListener("input", () => { range.value = ma.value; });
+  el.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => act(mac, el, b.dataset.a)));
+  el.querySelectorAll(".fields input").forEach((i) => i.addEventListener("input", () => paintPlan(el)));
+  paintPlan(el);
+  rack.appendChild(el);
+  units.set(mac, { el, state: null });
+}
+
+function field(el, name, text, cls) {
+  const dd = el.querySelector(`[data-f="${name}"]`);
+  dd.textContent = text;
+  dd.className = cls || "";
+}
+
+function paintUnit(h) {
+  const u = units.get(h.mac);
+  u.state = h;
+  const el = u.el;
+  el.classList.toggle("is-armed", !!h.armed && h.online);
+  el.classList.toggle("is-lost", !h.online);
+  field(el, "link", h.online ? "linked" : "lost", h.online ? "" : "hot");
+  field(el, "vbat", h.vbat == null ? "?" : `${h.vbat.toFixed(2)} V`, h.vbat != null && h.vbat < 6.4 ? "hot" : "");
+  field(el, "armed", h.armed ? "ARMED" : "safe", h.armed ? "hot" : "off");
+  field(el, "hv", h.hv ? "ON" : "off", h.hv ? "hot" : "off");
+  const hv = el.querySelector('[data-a="hv"]');
+  hv.textContent = h.hv ? "Rail off" : "Rail on";
+  hv.classList.toggle("is-on", !!h.hv);
+  el.querySelector('[data-a="arm"]').classList.toggle("is-on", !!h.armed);
+  paintLast(u, h.last);
+  el.querySelectorAll("button").forEach((b) => {
+    const needsArm = ["hv", "pulse", "burst", "sets", "sense"].includes(b.dataset.a) && !(b.dataset.a === "hv" && h.hv);
+    b.disabled = !h.online || (needsArm && !h.armed);
+  });
+}
+
+// what the unit was last told, whoever sent it; the fields follow each new command
+function paintLast(u, last) {
+  const el = u.el;
+  if (!last || !last.kind) { field(el, "lasthit", last && last.ma != null ? `${last.ma} mA set` : "none yet", "off"); return; }
+  const ma = last.ma != null ? `${last.ma} mA` : "? mA";
+  let text;
+  if (last.kind === "pulse") text = `${ma} x ${last.width} us, 1 pulse`;
+  else {
+    const burstMs = Math.ceil(last.count * 1000 / last.hz);
+    const totalMs = last.sets * burstMs + (last.sets - 1) * (last.gap || 0);
+    text = `${ma} x ${last.width} us, ${last.sets > 1 ? `${last.sets} x ` : ""}${last.count} @ ${last.hz} Hz` +
+      (last.sets > 1 ? `, ${last.gap} ms gaps` : "") + ` = ${last.sets * last.count} pulses, ${totalMs} ms`;
+  }
+  field(el, "lasthit", `${text} (${last.t})`, "");
+  if (u.lastSeq === last.seq) return;
+  u.lastSeq = last.seq;
+  const put = (name, v) => { if (v != null) el.querySelector(`[data-i="${name}"]`).value = v; };
+  put("ma", last.ma); put("ma-range", last.ma); put("width", last.width);
+  if (last.kind !== "pulse") { put("hz", last.hz); put("count", last.count); put("sets", last.sets); put("gap", last.gap); }
+  paintPlan(el);
+}
+
+function paintLog(lines) {
+  const log = document.getElementById("log");
+  const pinned = log.scrollTop + log.clientHeight >= log.scrollHeight - 8;
+  log.textContent = "";
+  for (const l of lines) {
+    const t = document.createElement("span");
+    t.className = "t";
+    t.textContent = l.t + "  ";
+    const s = document.createElement("span");
+    s.className = l.kind;
+    s.textContent = (l.kind === "sent" ? "> " : "  ") + l.text + "\n";
+    log.append(t, s);
+  }
+  if (pinned) log.scrollTop = log.scrollHeight;
+}
+
+async function refresh() {
+  const link = document.getElementById("link");
+  let s;
+  try {
+    s = await (await fetch("/api/state")).json();
+  } catch (e) {
+    link.innerHTML = '<span class="bad">Console server not answering</span>';
+    return;
+  }
+  if (!s.connected) link.innerHTML = '<span class="bad">Master not connected.</span> Plug it into this computer over USB.';
+  else link.textContent = `Master ${s.master || "?"} on ${s.port}` + (s.demo ? " (simulated)" : "");
+  s.helpers.forEach((h, i) => {
+    if (!units.has(h.mac)) addUnit(h.mac, i + 1);
+    paintUnit(h);
+  });
+  document.getElementById("empty").hidden = s.helpers.length > 0;
+  paintLog(s.log);
+}
+
+document.getElementById("stop-all").addEventListener("click", async () => { await post("/api/stop"); refresh(); });
+refresh();
+setInterval(refresh, 1000);
+</script>
+</body>
+</html>

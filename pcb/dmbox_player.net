@@ -1,0 +1,5577 @@
+(export
+	(version "E")
+	(design
+		(source "dmbox_player.kicad_sch")
+		(date "2026-10-06T22:57:49")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "DM damage box - player unit")
+				(company)
+				(rev "0.1 draft")
+				(date "2026-10-06")
+				(source "dmbox_player.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "BT1")
+			(value "18650 holder")
+			(footprint "jlc:BAT-TH_BH-18650-A1AJ005")
+			(fields
+				(field
+					(name "LCSC") "C5290176")
+				(field
+					(name "Footprint") "jlc:BAT-TH_BH-18650-A1AJ005")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "BH-18650-A1AJ005")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5290176")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Battery Connectors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e77a784f-634b-4484-91b7-11eb4fb5477b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "BT2")
+			(value "18650 holder")
+			(footprint "jlc:BAT-TH_BH-18650-A1AJ005")
+			(fields
+				(field
+					(name "LCSC") "C5290176")
+				(field
+					(name "Footprint") "jlc:BAT-TH_BH-18650-A1AJ005")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "BH-18650-A1AJ005")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5290176")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Battery Connectors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fcb2bc51-20f3-4076-823d-b537ab925ce1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "4.7u 100V")
+			(footprint "jlc:C1206")
+			(fields
+				(field
+					(name "LCSC") "C22367839")
+				(field
+					(name "Footprint") "jlc:C1206")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "HHV1206R7475K101NSPJ")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C22367839")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0df0628c-370f-4a7e-94b2-f51a2b3f8c15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "4.7u 100V")
+			(footprint "jlc:C1206")
+			(fields
+				(field
+					(name "LCSC") "C22367839")
+				(field
+					(name "Footprint") "jlc:C1206")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "HHV1206R7475K101NSPJ")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C22367839")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5313777e-5db3-4356-b455-778c5d200ff8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100n")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dd6e3cd0-4128-422b-a381-1c9588b0aa77")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100p")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14858")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14858")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32266796-cbf0-4d6f-9ddb-dd13c15e5ceb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "100n")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "092bc632-a70c-49d8-9d93-49930a630329")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "100n")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "85f258d2-96cc-4472-8876-4b7540ce247f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "10u 25V")
+			(footprint "jlc:C0805")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "Footprint") "jlc:C0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CL21A106KAYNNNE")
+				(description "10uF (106) ±10% 25V")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dcdf4398-42c5-461a-ba9a-ae9ae2635403")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C31")
+			(value "22u 25V")
+			(footprint "jlc:C0805")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "Footprint") "jlc:C0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CL21A106KAYNNNE")
+				(description "10uF (106) ±10% 25V")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e403f574-2e23-43ee-b578-51524a77944a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C40")
+			(value "22u 25V")
+			(footprint "jlc:C0805")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "Footprint") "jlc:C0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CL21A106KAYNNNE")
+				(description "10uF (106) ±10% 25V")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6ff57903-7439-4289-afaa-53900ee7428f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C41")
+			(value "100n")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d347b70b-2c25-4db6-bf4c-f26a82af2168")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C42")
+			(value "10u 100V")
+			(footprint "jlc:C1210")
+			(fields
+				(field
+					(name "LCSC") "C5156756")
+				(field
+					(name "Footprint") "jlc:C1210")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "FS32X106K101EGG")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5156756")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b15620af-c8c6-42dd-a9e1-3dedca831b76")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C43")
+			(value "10u 100V")
+			(footprint "jlc:C1210")
+			(fields
+				(field
+					(name "LCSC") "C5156756")
+				(field
+					(name "Footprint") "jlc:C1210")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "FS32X106K101EGG")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5156756")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f2de4e6-3037-4f2a-8450-6fd122eeda6c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C60")
+			(value "100n")
+			(footprint "jlc:C0603")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "CC0603KRX7R9BB104")
+				(description "100nF (104) ±10% 50V")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Multilayer Ceramic Capacitors MLCC - SMD/SMT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a27f5716-acd3-464b-9a1d-76ff965a5e5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SS210")
+			(footprint "jlc:SMA_L4.3-W2.6-LS5.2-RD")
+			(fields
+				(field
+					(name "LCSC") "C14996")
+				(field
+					(name "Footprint") "jlc:SMA_L4.3-W2.6-LS5.2-RD")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "SS210")
+				(description "SS210")
+			)
+			(property
+				(name "LCSC")
+				(value "C14996")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky Barrier Diodes (SBD)")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad5b23d7-8b4b-45cb-b1a5-576665adb1ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "SS210")
+			(footprint "jlc:SMA_L4.3-W2.6-LS5.2-RD")
+			(fields
+				(field
+					(name "LCSC") "C14996")
+				(field
+					(name "Footprint") "jlc:SMA_L4.3-W2.6-LS5.2-RD")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "SS210")
+				(description "SS210")
+			)
+			(property
+				(name "LCSC")
+				(value "C14996")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky Barrier Diodes (SBD)")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b6a41f67-fc0f-4e98-9902-7fd1503f0819")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "PJ-320D")
+			(footprint "jlc:AUDIO-SMD_PJ-320D-1")
+			(fields
+				(field
+					(name "LCSC") "C431535")
+				(field
+					(name "Footprint") "jlc:AUDIO-SMD_PJ-320D-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "PJ-320D")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C431535")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Audio Connectors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad4f444a-dead-429c-ab6d-6a68865a54bb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "1x15 socket")
+			(footprint "jlc:HDR-TH_15P-P2.54-V-F")
+			(fields
+				(field
+					(name "LCSC") "C2932676")
+				(field
+					(name "Footprint") "jlc:HDR-TH_15P-P2.54-V-F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "KH-2.54FH-1X15P-H8.5")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2932676")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Female Headers")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c570cbcf-aeac-4000-b716-8e09936540a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "1x15 socket")
+			(footprint "jlc:HDR-TH_15P-P2.54-V-F")
+			(fields
+				(field
+					(name "LCSC") "C2932676")
+				(field
+					(name "Footprint") "jlc:HDR-TH_15P-P2.54-V-F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "KH-2.54FH-1X15P-H8.5")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2932676")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Female Headers")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "db6d096c-2c5f-4fd7-b73d-c694a50c03fc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "68uH")
+			(footprint "jlc:IND-SMD_L6.0-W6.0_SWPA6045S")
+			(fields
+				(field
+					(name "LCSC") "C53663")
+				(field
+					(name "Footprint") "jlc:IND-SMD_L6.0-W6.0_SWPA6045S")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "SWPA6045S680MT")
+				(description "68μH")
+			)
+			(property
+				(name "LCSC")
+				(value "C53663")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Power Inductors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3d842a9-cc5d-4086-8e7e-e22135076f7f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LED1")
+			(value "red")
+			(footprint "jlc:LED-SMD_L1.6-W0.8-R-RD")
+			(fields
+				(field
+					(name "LCSC") "C2286")
+				(field
+					(name "Footprint") "jlc:LED-SMD_L1.6-W0.8-R-RD")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "KT-0603R")
+				(description "0603")
+			)
+			(property
+				(name "LCSC")
+				(value "C2286")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Light Emitting Diodes (LED)")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2ae061b-d99c-4a97-a323-5336e2719551")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "MMBT5551")
+			(footprint "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+			(fields
+				(field
+					(name "LCSC") "C2145")
+				(field
+					(name "Footprint") "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "MMBT5551_C2145")
+				(description "MMBT5551 G1 H200-300")
+			)
+			(property
+				(name "LCSC")
+				(value "C2145")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Bipolar Transistors - BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "38db56ce-34ff-432c-a04c-39e9dadff032")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "2N7002")
+			(footprint "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+			(fields
+				(field
+					(name "LCSC") "C8545")
+				(field
+					(name "Footprint") "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "2N7002")
+				(description "2N7002 7002")
+			)
+			(property
+				(name "LCSC")
+				(value "C8545")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "MOSFETs")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "24e0282a-b313-446b-a6de-6cba7807f1de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "AO3401A")
+			(footprint "jlc:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR")
+			(fields
+				(field
+					(name "LCSC") "C15127")
+				(field
+					(name "Footprint") "jlc:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "AO3401A")
+				(description "AO3401A")
+			)
+			(property
+				(name "LCSC")
+				(value "C15127")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "MOSFETs")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "720f1e83-1f0f-4651-b8f3-06e719e4f787")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "AO3401A")
+			(footprint "jlc:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR")
+			(fields
+				(field
+					(name "LCSC") "C15127")
+				(field
+					(name "Footprint") "jlc:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "AO3401A")
+				(description "AO3401A")
+			)
+			(property
+				(name "LCSC")
+				(value "C15127")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "MOSFETs")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b5c9ffa-27e0-4614-83d6-1ff3e907dfc8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q5")
+			(value "FS8205A")
+			(footprint "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+			(fields
+				(field
+					(name "LCSC") "C2830320")
+				(field
+					(name "Footprint") "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "FS8205A_C2830320")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2830320")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "MOSFETs")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f7aaf4cf-d6a9-4ffe-b5e4-169f6b726b80")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10R 1%")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C22859")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C22859")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8b376927-1ecf-484d-a71c-cef4bd359db3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "100R")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C22775")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C22775")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a2ed60d-b243-4f0b-aad6-3424d6610dbc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "836c628c-c40d-4312-b992-ad0a42b26285")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3297f8ff-9bb1-4019-82cd-09a01c6afb81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C21190")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C21190")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5d1e4494-9421-4ad0-add2-3a7cbeaed35a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "3.3k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C22978")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C22978")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6b29d342-9d46-47e5-8237-1af330cef809")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "330R")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C23138")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C23138")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a145741c-a870-4ead-9a6b-1a2229d77de5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "330R")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C23138")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C23138")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f9c95b33-3fdd-457f-8478-40b0a9903e28")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "2k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C22975")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C22975")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f0fdd53-19e7-447e-960a-d022f1c0a49d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "100k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25803")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25803")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2e693b6-7b11-4041-85b7-ec617d8b5412")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R40")
+			(value "200k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25811")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25811")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5859d8fc-a2e4-43a8-8fe1-c992d2cf4abf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R41")
+			(value "5.1k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C23186")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C23186")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7cc4c55d-3dc2-46da-a880-105af1e38275")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R42")
+			(value "100k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25803")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25803")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "599750df-ccd9-4f17-a400-de7ffdbcdae0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R50")
+			(value "330R")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C23138")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C23138")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0c82f9e5-d021-48e8-a86c-76d3182f6938")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R60")
+			(value "100k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C25803")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C25803")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9ae23dbc-9215-487f-8633-3a1d2c2310db")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R61")
+			(value "33k")
+			(footprint "jlc:R0603")
+			(fields
+				(field
+					(name "LCSC") "C4216")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0603WAF1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C4216")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1811935-faf5-4100-97e5-24aa0bf2ccec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RD1")
+			(value "10k")
+			(footprint "jlc:R0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "Footprint") "jlc:R0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0805W8F1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7a240ced-183c-4e89-bdb3-2f5358122af8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RD2")
+			(value "10k")
+			(footprint "jlc:R0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "Footprint") "jlc:R0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "0805W8F1002T5E")
+				(description "10KΩ (1002) ±1%")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Resistors")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ab540565-9b93-46cb-97e7-16a181a4b3a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "MSK12C02")
+			(footprint "jlc:SW-TH_MSK12C02")
+			(fields
+				(field
+					(name "LCSC") "C431540")
+				(field
+					(name "Footprint") "jlc:SW-TH_MSK12C02")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "MSK12C02")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C431540")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Slide Switches")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f1d25c70-7697-4e4b-9fd7-7c44e30b8e02")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "HV")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5a438b7d-2b44-461c-831c-a79a1f18d735")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "SENSE")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ae9418e-8201-4f0a-b5fb-6ee51da38cf9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "72f59a6a-a9e4-4996-a3d3-bc3d5aff2138")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "COLL")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ede1120f-0d08-453e-8dc2-97a6729f77a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "PADA")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5ec6e2f4-2ecf-4dd7-972c-14284323a937")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "+5V")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "dm")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fe8103c3-ed9a-4ead-993b-f9efd8c7d5b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "MCP6002")
+			(footprint "jlc:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL")
+			(fields
+				(field
+					(name "LCSC") "C7377")
+				(field
+					(name "Footprint") "jlc:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "MCP6002T-I_SN")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C7377")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Operational Amplifier")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5aca2e32-0f68-486f-a2a7-cdf92ff786d0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "XL6019E1")
+			(footprint "jlc:TO-263-5_L10.2-W9.9-P1.70-LS14.4-TL")
+			(fields
+				(field
+					(name "LCSC") "C73018")
+				(field
+					(name "Footprint") "jlc:TO-263-5_L10.2-W9.9-P1.70-LS14.4-TL")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "XL6019E1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C73018")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "DC-DC Converters")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3a9bd730-bfc1-4b43-8700-f9de3ab15ac3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "AMS1117-5.0")
+			(footprint "jlc:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR")
+			(fields
+				(field
+					(name "LCSC") "C6187")
+				(field
+					(name "Footprint") "jlc:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "AMS1117-5.0")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C6187")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Linear Voltage Regulators (LDO)")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c9a0bbd-9deb-470d-b991-34a7f5e308a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "HY2120-CB")
+			(footprint "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+			(fields
+				(field
+					(name "LCSC") "C116509")
+				(field
+					(name "Footprint") "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "jlc")
+				(part "HY2120CB")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C116509")
+			)
+			(property
+				(name "Sheetname")
+				(value "dmbox_player")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dmbox_player.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Battery Management ICs")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a708e6a4-ae64-4909-a179-ffae87f829d2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "dm")
+			(part "TP")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TP")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "0603WAF1002T5E")
+			(description "10KΩ (1002) ±1%")
+			(docs "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25804.html")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "0603WAF1002T5E")
+				(field
+					(name "Footprint") "jlc:R0603")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25804.html")
+				(field
+					(name "Description") "10KΩ (1002) ±1%")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(厚声)")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "0805W8F1002T5E")
+			(description "10KΩ (1002) ±1%")
+			(docs "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "0805W8F1002T5E")
+				(field
+					(name "Footprint") "jlc:R0805")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html")
+				(field
+					(name "Description") "10KΩ (1002) ±1%")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(厚声)")
+				(field
+					(name "MPN") "0805W8F1002T5E")
+				(field
+					(name "LCSC Part") "C17414")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "2N7002")
+			(description "2N7002 7002")
+			(docs "https://lcsc.com/product-detail/MOSFET_2N7002-7002_C8545.html")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "2N7002")
+				(field
+					(name "Footprint") "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/MOSFET_2N7002-7002_C8545.html")
+				(field
+					(name "Description") "2N7002 7002")
+				(field
+					(name "Manufacturer") "CJ(江苏长电/长晶)")
+				(field
+					(name "MPN") "2N7002")
+				(field
+					(name "LCSC Part") "C8545")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "AMS1117-5.0")
+			(docs "https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_AMS_AMS1117-5-0_AMS1117-5-0_C6187.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AMS1117-5.0")
+				(field
+					(name "Footprint") "jlc:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_AMS_AMS1117-5-0_AMS1117-5-0_C6187.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Advanced Monolithic Systems")
+				(field
+					(name "MPN") "AMS1117-5.0")
+				(field
+					(name "LCSC Part") "C6187")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "VOUT")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "VIN")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "VOUT")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "AO3401A")
+			(description "AO3401A")
+			(docs "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "AO3401A")
+				(field
+					(name "Footprint") "jlc:SOT-23_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html")
+				(field
+					(name "Description") "AO3401A")
+				(field
+					(name "Manufacturer") "AOS")
+				(field
+					(name "MPN") "AO3401A")
+				(field
+					(name "LCSC Part") "C15127")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "BH-18650-A1AJ005")
+			(docs "https://www.lcsc.com/datasheet/C5290176.pdf")
+			(fields
+				(field
+					(name "Reference") "BT")
+				(field
+					(name "Value") "BH-18650-A1AJ005")
+				(field
+					(name "Footprint") "jlc:BAT-TH_BH-18650-A1AJ005")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C5290176.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "MYOUNG(美阳)")
+				(field
+					(name "MPN") "BH-18650-A1AJ005")
+				(field
+					(name "LCSC Part") "C5290176")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "CC0603KRX7R9BB104")
+			(description "100nF (104) ±10% 50V")
+			(docs "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_100nF-104-10-50V_C14663.html")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "CC0603KRX7R9BB104")
+				(field
+					(name "Footprint") "jlc:C0603")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_100nF-104-10-50V_C14663.html")
+				(field
+					(name "Description") "100nF (104) ±10% 50V")
+				(field
+					(name "Manufacturer") "YAGEO(国巨)")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "CL21A106KAYNNNE")
+			(description "10uF (106) ±10% 25V")
+			(docs "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "CL21A106KAYNNNE")
+				(field
+					(name "Footprint") "jlc:C0805")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html")
+				(field
+					(name "Description") "10uF (106) ±10% 25V")
+				(field
+					(name "Manufacturer") "SAMSUNG(三星)")
+				(field
+					(name "MPN") "CL21A106KAYNNNE")
+				(field
+					(name "LCSC Part") "C15850")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "FS32X106K101EGG")
+			(docs "https://www.lcsc.com/datasheet/C5156756.pdf")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "FS32X106K101EGG")
+				(field
+					(name "Footprint") "jlc:C1210")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C5156756.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "PSA(信昌电陶)")
+				(field
+					(name "MPN") "FS32X106K101EGG")
+				(field
+					(name "LCSC Part") "C5156756")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "FS8205A_C2830320")
+			(docs "https://www.lcsc.com/datasheet/C2830320.pdf")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "FS8205A_C2830320")
+				(field
+					(name "Footprint") "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C2830320.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "TECH PUBLIC(台舟)")
+				(field
+					(name "MPN") "FS8205A")
+				(field
+					(name "LCSC Part") "C2830320")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "S1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "D1/D2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "S2")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "G2")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "D1/D2")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "G1")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "HHV1206R7475K101NSPJ")
+			(docs "https://www.lcsc.com/datasheet/C22367839.pdf")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "HHV1206R7475K101NSPJ")
+				(field
+					(name "Footprint") "jlc:C1206")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C22367839.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Chinocera(华瓷)")
+				(field
+					(name "MPN") "HHV1206R7475K101NSPJ")
+				(field
+					(name "LCSC Part") "C22367839")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "HY2120CB")
+			(docs "https://lcsc.com/product-detail/Battery-Protection-ICs_HY2120CB_C116509.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "HY2120CB")
+				(field
+					(name "Footprint") "jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Battery-Protection-ICs_HY2120CB_C116509.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "HYCON(宏康)")
+				(field
+					(name "MPN") "HY2120-CB")
+				(field
+					(name "LCSC Part") "C116509")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OD")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "OC")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "CS")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "VC")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "VDD")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "VSS")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "KH-2.54FH-1X15P-H8.5")
+			(docs "https://www.lcsc.com/datasheet/C2932676.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "KH-2.54FH-1X15P-H8.5")
+				(field
+					(name "Footprint") "jlc:HDR-TH_15P-P2.54-V-F")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C2932676.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "kinghelm(金航标)")
+				(field
+					(name "MPN") "KH-2.54FH-1X15P-H8.5")
+				(field
+					(name "LCSC Part") "C2932676")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "7")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "8")
+					(type "unspecified")
+				)
+				(pin
+					(num "9")
+					(name "9")
+					(type "unspecified")
+				)
+				(pin
+					(num "10")
+					(name "10")
+					(type "unspecified")
+				)
+				(pin
+					(num "11")
+					(name "11")
+					(type "unspecified")
+				)
+				(pin
+					(num "12")
+					(name "12")
+					(type "unspecified")
+				)
+				(pin
+					(num "13")
+					(name "13")
+					(type "unspecified")
+				)
+				(pin
+					(num "14")
+					(name "14")
+					(type "unspecified")
+				)
+				(pin
+					(num "15")
+					(name "15")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "KT-0603R")
+			(description "0603")
+			(docs "https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Red-LED-0603_C2286.html")
+			(fields
+				(field
+					(name "Reference") "LED")
+				(field
+					(name "Value") "KT-0603R")
+				(field
+					(name "Footprint") "jlc:LED-SMD_L1.6-W0.8-R-RD")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Red-LED-0603_C2286.html")
+				(field
+					(name "Description") "0603")
+				(field
+					(name "Manufacturer") "KENTO")
+				(field
+					(name "MPN") "KT-0603R")
+				(field
+					(name "LCSC Part") "C2286")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "K")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "MCP6002T-I_SN")
+			(docs "https://lcsc.com/product-detail/Low-Power-OpAmps_MICROCHIP_MCP6002T-I-SN_MCP6002T-I-SN_C7377.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MCP6002T-I/SN")
+				(field
+					(name "Footprint") "jlc:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Low-Power-OpAmps_MICROCHIP_MCP6002T-I-SN_MCP6002T-I-SN_C7377.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "MICROCHIP(美国微芯)")
+				(field
+					(name "MPN") "MCP6002T-I/SN")
+				(field
+					(name "LCSC Part") "C7377")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUTA")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "-INA")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "+INA")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "-VSS")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "+INB")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "-INB")
+					(type "unspecified")
+				)
+				(pin
+					(num "7")
+					(name "OUTB")
+					(type "unspecified")
+				)
+				(pin
+					(num "8")
+					(name "VDD")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "MMBT5551_C2145")
+			(description "MMBT5551 G1 H200-300")
+			(docs "https://lcsc.com/product-detail/Transistors-NPN-PNP_MMBT5551-G1-H-200-300_C2145.html")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "MMBT5551_C2145")
+				(field
+					(name "Footprint") "jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Transistors-NPN-PNP_MMBT5551-G1-H-200-300_C2145.html")
+				(field
+					(name "Description") "MMBT5551 G1 H200-300")
+				(field
+					(name "Manufacturer") "CJ(江苏长电/长晶)")
+				(field
+					(name "MPN") "MMBT5551(RANGE:200-300)")
+				(field
+					(name "LCSC Part") "C2145")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "B")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "E")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "MSK12C02")
+			(docs "https://lcsc.com/product-detail/Toggle-Switches_SHOU-HAN-MSK12C02_C431540.html")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "MSK12C02")
+				(field
+					(name "Footprint") "jlc:SW-TH_MSK12C02")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Toggle-Switches_SHOU-HAN-MSK12C02_C431540.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "SHOU HAN(首韩)")
+				(field
+					(name "MPN") "MSK12C02")
+				(field
+					(name "LCSC Part") "C431540")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "PJ-320D")
+			(docs "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html")
+			(fields
+				(field
+					(name "Reference") "CN")
+				(field
+					(name "Value") "PJ-320D")
+				(field
+					(name "Footprint") "jlc:AUDIO-SMD_PJ-320D-1")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "SHOU HAN(首韩)")
+				(field
+					(name "MPN") "PJ-320D")
+				(field
+					(name "LCSC Part") "C431535")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "SS210")
+			(description "SS210")
+			(docs "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_SS210_C14996.html")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SS210")
+				(field
+					(name "Footprint") "jlc:SMA_L4.3-W2.6-LS5.2-RD")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_SS210_C14996.html")
+				(field
+					(name "Description") "SS210")
+				(field
+					(name "Manufacturer") "MDD(辰达半导体)")
+				(field
+					(name "MPN") "SS210")
+				(field
+					(name "LCSC Part") "C14996")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "SWPA6045S680MT")
+			(description "68μH")
+			(docs "https://lcsc.com/product-detail/Power-Inductors_68mH_C53663.html")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "SWPA6045S680MT")
+				(field
+					(name "Footprint") "jlc:IND-SMD_L6.0-W6.0_SWPA6045S")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/Power-Inductors_68mH_C53663.html")
+				(field
+					(name "Description") "68μH")
+				(field
+					(name "Manufacturer") "Sunlord(顺络)")
+				(field
+					(name "MPN") "SWPA6045S680MT")
+				(field
+					(name "LCSC Part") "C53663")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "jlc")
+			(part "XL6019E1")
+			(docs "https://lcsc.com/product-detail/DC-DC-Converters_XL6019E1_C73018.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "XL6019E1")
+				(field
+					(name "Footprint") "jlc:TO-263-5_L10.2-W9.9-P1.70-LS14.4-TL")
+				(field
+					(name "Datasheet") "https://lcsc.com/product-detail/DC-DC-Converters_XL6019E1_C73018.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "XLSEMI(芯龙)")
+				(field
+					(name "MPN") "XL6019E1")
+				(field
+					(name "LCSC Part") "C73018")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "EN")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "SW")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "VIN")
+					(type "unspecified")
+				)
+				(pin
+					(num "5")
+					(name "FB")
+					(type "unspecified")
+				)
+				(pin
+					(num "6")
+					(name "SW")
+					(type "unspecified")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "jlc")
+			(uri "${KIPRJMOD}/lib/jlc.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/+3V3")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J3")
+				(pin "15")
+				(pinfunction "15_15")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "VDD_8")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "2")
+			(name "/+5V")
+			(class "Default")
+			(node
+				(ref "C31")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "TP6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "VOUT_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "VOUT_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "3")
+			(name "/BASE")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "/BATN")
+			(class "Default")
+			(node
+				(ref "BT2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pinfunction "S1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "VSS_6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "5")
+			(name "/BATP")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/BMID")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "BT2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/CMID")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "8")
+			(name "/COLL")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "RD2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/CS")
+			(class "Default")
+			(node
+				(ref "R22")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "CS_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "10")
+			(name "/DAC")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "8_8")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/EN_HV")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R42")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "EN_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "12")
+			(name "/FB")
+			(class "Default")
+			(node
+				(ref "R40")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R41")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "FB_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "13")
+			(name "/FETD")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pinfunction "D1/D2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q5")
+				(pin "5")
+				(pinfunction "D1/D2_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "14")
+			(name "/GATE")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "10_10")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C30")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C31")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C40")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C41")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C42")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C43")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C60")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J2")
+				(pin "14")
+				(pinfunction "14_14")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J3")
+				(pin "14")
+				(pinfunction "14_14")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "LED1")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pinfunction "S2_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R41")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R42")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R61")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "SW1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "-VSS_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "+INB_5")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "16")
+			(name "/GSW")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "17")
+			(name "/HV")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C42")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C43")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R40")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "RD1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/HY_VC")
+			(class "Default")
+			(node
+				(ref "C21")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "VC_4")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "19")
+			(name "/HY_VDD")
+			(class "Default")
+			(node
+				(ref "C20")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "VDD_5")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "20")
+			(name "/LED_A")
+			(class "Default")
+			(node
+				(ref "LED1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R50")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "/LED_DRV")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "7_7")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R50")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "22")
+			(name "/NINV")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "-INA_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "23")
+			(name "/NPLUS")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "+INA_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "24")
+			(name "/OC")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "4")
+				(pinfunction "G2_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "OC_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "25")
+			(name "/OD")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "6")
+				(pinfunction "G1_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "OD_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "26")
+			(name "/OPB")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "-INB_6")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "OUTB_7")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "27")
+			(name "/OPOUT")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "OUTA_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "28")
+			(name "/PADA")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/PMID")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "/RDM")
+			(class "Default")
+			(node
+				(ref "RD1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "RD2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "31")
+			(name "/SENSE")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/SWN")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "SW_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "SW_6")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "33")
+			(name "/VBAT_SENSE")
+			(class "Default")
+			(node
+				(ref "C60")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R60")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R61")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "34")
+			(name "/VIN_DEV")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J2")
+				(pin "15")
+				(pinfunction "15_15")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "35")
+			(name "/VSW")
+			(class "Default")
+			(node
+				(ref "C30")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C40")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "C41")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R60")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "VIN_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "VIN_3")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(J2-Pad1)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(J2-Pad2)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(J2-Pad3)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(J2-Pad5)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(J2-Pad9)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "9_9")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(J2-Pad11)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "11")
+				(pinfunction "11_11")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(J2-Pad12)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "12")
+				(pinfunction "12_12")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(J2-Pad13)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "13")
+				(pinfunction "13_13")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(J3-Pad1)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(J3-Pad2)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(J3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(J3-Pad4)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(J3-Pad5)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(J3-Pad6)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(J3-Pad7)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "7")
+				(pinfunction "7_7")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(J3-Pad8)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "8")
+				(pinfunction "8_8")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(J3-Pad9)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "9")
+				(pinfunction "9_9")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(J3-Pad10)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "10")
+				(pinfunction "10_10")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(J3-Pad11)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "11")
+				(pinfunction "11_11")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(J3-Pad12)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "12")
+				(pinfunction "12_12")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(J3-Pad13)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "13")
+				(pinfunction "13_13")
+				(pintype "unspecified+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(SW1-Pad3)")
+			(class "Default")
+			(node
+				(ref "SW1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified+no_connect")
+			)
+		)
+	)
+)

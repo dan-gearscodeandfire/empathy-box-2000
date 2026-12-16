@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "master")(type "KiCad")(uri "${KIPRJMOD}/lib/master.pretty")(options "")(descr "DM box master: module socket footprints, from gen_fp.py"))
+  (lib (name "jlc")(type "KiCad")(uri "${KIPRJMOD}/lib/jlc.pretty")(options "")(descr "JLCPCB SMD footprints via easyeda2kicad"))
+)

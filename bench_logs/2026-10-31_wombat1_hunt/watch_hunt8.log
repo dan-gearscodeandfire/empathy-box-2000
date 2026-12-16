@@ -1,0 +1,58 @@
+watch: LED1 shows 0x6D for 1200 s (solid = answers, off = absent, fast blink = bus stuck)
+[32632] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[35000] alive | watch: 0x6D answered 24/24 probes in the last 5 s | its frames 34795
+[40000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 39754
+[45000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 44712
+[50000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 49671
+[52832] watch: 0x6D absent (code 2) | 0x6E answers
+[53032] verdict: back after 200 ms, frames 52448 -> 52745: KEPT RUNNING, so power held and a DATA line broke (SDA or SCL)
+[53032] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[53132] watch: 0x6D absent (code 2) | 0x6E answers
+[53632] verdict: back after 500 ms, frames 52745 -> 53340: KEPT RUNNING, so power held and a DATA line broke (SDA or SCL)
+[53632] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[53832] watch: 0x6D absent (code 2) | 0x6E answers
+[53932] verdict: back after 100 ms, frames 53439 -> 53638: KEPT RUNNING, so power held and a DATA line broke (SDA or SCL)
+[53932] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[55000] alive | watch: 0x6D answered 42/50 probes in the last 5 s | its frames 54629
+[60000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 59587
+[65000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 64545
+[70000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 69502
+[75000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 74460
+[80000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 79419
+[85000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 84378
+[90000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 89335
+[95000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 94292
+[100000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 99250
+[105000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 104207
+[110000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 109165
+[115000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 114122
+[120000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 119080
+[125000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 124039
+[130000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 128997
+[135000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 133955
+[140000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 138913
+[144632] watch: 0x6D absent (code 2) | 0x6E answers
+[145000] alive | watch: 0x6D answered 46/50 probes in the last 5 s | its frames 143475
+[145332] verdict: back after 700 ms, frames 143475 -> 144268: KEPT RUNNING, so power held and a DATA line broke (SDA or SCL)
+[145332] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[145632] watch: 0x6D absent (code 2) | 0x6E answers
+[150000] alive | watch: 0x6D answered 3/50 probes in the last 5 s | its frames 144467
+[155000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[160000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[165000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[170000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[175000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[180000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[185000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[190000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[195000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[200000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[205000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[210000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[215000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[220000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[225000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[230000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+[235000] alive | watch: 0x6D answered 0/50 probes in the last 5 s | its frames 144467
+
+[capture: port lost after 207 s: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))]

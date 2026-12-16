@@ -1,0 +1,119 @@
+ets Jul 29 2019 12:21:46?
+?
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)?
+configsip: 0, SPIWP:0xee?
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00?
+mode:DIO, clock div:2?
+load:0x3fff0030,len:1184?
+load:0x40078000,len:13232?
+load:0x40080400,len:3028?
+entry 0x400805e4?
+?
+=== DIAG REPORT ===?
+bus lines: SDA pd=1 pu=1 | SCL pd=1 pu=1 | short: SCL stays 1 when SDA low, SDA stays 1 when SCL low
+  endTransmission(0x70) = 0 (0 ok, 2 NACK, 4/5 bus error/timeout)
+main bus: 0x6D 0x6E 0x70?
+mux: 0x70
+  ch0: -?
+  ch1: -?
+  ch2: -?
+  ch3: -?
+  ch4: -?
+  ch5: -?
+  ch6: -?
+  ch7: -?
+wombat 0x6D: version 'S04B203', supply 3350 mV
+wombat 0x6E: version 'S04B203', supply 3371 mV
+oled: NONE found behind the mux?
+inputs: SW1=1 SW2=1 SW3=1 SW4=0 ROLL=0   (SW1-3 idle 1, SW4/ROLL idle 0)?
+led1: blinking 1 Hz on D23 (active-low)?
+=== END REPORT ===?
+watch: LED1 shows 0x6D for 1200 s (solid = answers, off = absent, fast blink = bus stuck)
+[1205] watch: 0x6D ANSWERS (code 0) | 0x6E answers
+[5000] alive | watch: 0x6D answered 38/38 probes in the last 5 s | its frames 4357
+[10000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 9313
+[15000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 14270
+[20000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 19227
+[25000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 24183
+[30000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 29139
+[35000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 34095
+[40000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 39051
+[45000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 44007
+[50000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 48963
+[55000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 53919
+[60000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 58876
+[65000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 63832
+[70000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 68788
+[75000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 73744
+[80000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 78700
+[85000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 83657
+[90000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 88614
+[95000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 93571
+[100000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 98527
+[105000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 103484
+[110000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 108440
+[115000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 113396
+[120000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 118353
+[125000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 123309
+[130000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 128265
+[135000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 133221
+[140000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 138176
+[145000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 143132
+[150000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 148088
+[155000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 153043
+[160000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 157999
+[165000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 162955
+[170000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 167911
+[175000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 172867
+[180000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 177823
+[185000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 182778
+[190000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 187734
+????????????????????????????????????????????????????????????????wered 50/50 probes in the last 5 s | its frames 192689
+[200000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 197645
+[205000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 202601
+[210000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 207557
+[215000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 212513
+[220000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 217469
+[225000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 222426
+[230000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 227382
+[235000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 232339
+[240000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 237295
+[245000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 242251
+[250000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 247207
+[255000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 252163
+[260000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 257119
+[265000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 262076
+[270000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 267032
+[275000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 271988
+[280000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 276944
+[285000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 281900
+[290000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 286857
+[295000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 291813
+[300000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 296769
+[305000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 301725
+[310000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 306680
+[315000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 311636
+[320000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 316592
+[325000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 321548
+[330000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 326504
+[335000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 331460
+[340000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 336417
+[345000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 341373
+[350000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 346330
+[355000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 351286
+[360000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 356243
+[365000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 361200
+[370000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 366157
+[375000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 371114
+[380000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 376070
+[385000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 381027
+[390000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 385983
+[395000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 390939
+[400000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 395895
+[405000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 400851
+[410000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 405808
+[415000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 410764
+[420000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 415721
+[425000] alive | watch: 0x6D answered 50/50 probes in the last 5 s | its frames 420677
+
+[capture: port lost after 428 s: ClearCommError failed (PermissionError(13, 'Access is denied.', None, 5))]
